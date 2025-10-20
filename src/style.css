@@ -78,8 +78,9 @@ header{
 
 .card::after{
   position: absolute;
-  content: "яблоко";
+  content: "Яблоко";
   display: block;
+  font-size: 24px;
   border-radius: 10px;
   top: 0;
   left: 0;
